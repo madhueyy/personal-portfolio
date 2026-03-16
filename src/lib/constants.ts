@@ -79,7 +79,7 @@ export const skillsAndTechnologies = [
       "CSS",
       "React",
       "Next.js",
-      "Vue.js",
+      "Blazor",
       "tRPC",
       "Tailwind CSS",
       "Material UI",
@@ -94,9 +94,10 @@ export const skillsAndTechnologies = [
       "TypeScript",
       "Python",
       "Java",
+      "C#",
+      "ASP.NET Core",
       "C",
       "Bash",
-      "PostgreSQL",
     ],
   },
 
@@ -123,11 +124,11 @@ export const skillsAndTechnologies = [
       "Git",
       "AWS S3",
       "MongoDB",
-      "Prisma",
       "Docker",
-      "REST APIs",
-      "GraphQL",
+      "Azure DevOps",
+      "Pytest",
       "Jest",
+      "GraphQL",
     ],
   },
 ];
@@ -155,26 +156,6 @@ export const projects = [
     githubUrl:
       "https://www.figma.com/design/vfJnLBfyRXKcrAr41lZN3J/Frontend?node-id=0-1&p=f&t=Xg8BVgIfGzOcwz0S-0",
     liveUrl: "https://sentifi.vercel.app/",
-  },
-  {
-    title: "Planterior",
-    description:
-      "A responsive indoor plant shopping website with a built-in recommendation system. Users can browse, search, and filter plants by categories like price, popularity, and name. Includes detailed product pages and a seamless checkout experience, with efficient state management to track selected items.",
-    images: [
-      "/Planterior.png",
-      "/Planterior2.png",
-      "/Planterior3.png",
-      "/Planterior4.png",
-      "/Planterior5.png",
-      "/Planterior6.png",
-      "/Planterior7.png",
-      "/Planterior8.png",
-      "/Planterior9.png",
-    ],
-    tags: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
-    githubUrl:
-      "https://www.figma.com/design/SUuqqbwXmjCK7WGqbdSnFe/Planterior?t=Xg8BVgIfGzOcwz0S-0",
-    liveUrl: "https://planterior.vercel.app/",
   },
   {
     title: "LeetCraft",
@@ -208,31 +189,23 @@ export const projects = [
     githubUrl: "https://github.com/madhueyy/portfolio-2",
     liveUrl: "https://madhus-portfolio-2.vercel.app/",
   },
-
   {
-    title: "Airtable Clone",
+    title: "Fruit Focus",
     description:
-      "A full-featured Airtable-inspired application with Google authentication, allowing users to create bases, manage tables, and build customizable views. Includes advanced table functionality like filtering, sorting, searching, and hiding fields using TanStack Table. Supports infinite scroll and handles over 100k rows with efficient pagination.",
+      "An interactive web app that helps users discover seasonal fruits available across different regions of Australia. Features a powerful search system that filters fruits by name, nutritional content, or seasonality. Includes comprehensive fruit profiles with detailed macro and micronutrient data to support healthy and informed choices.",
     images: [
-      "/Airtable.png",
-      "/Airtable2.png",
-      "/Airtable3.png",
-      "/Airtable4.png",
-      "/Airtable5.png",
+      "/FruitFocus.png",
+      "/FruitFocus2.png",
+      "/FruitFocus3.png",
+      "/FruitFocus4.png",
+      "/FruitFocus5.png",
+      "/FruitFocus6.png",
     ],
-    tags: [
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "tRPC",
-      "TanStack Table",
-
-      "Prisma",
-    ],
-    githubUrl: "#",
-    liveUrl: "https://airtable-zeta.vercel.app/home",
+    tags: ["React", "TypeScript", "Mantine UI"],
+    githubUrl:
+      "https://www.figma.com/design/jFadqUyKAE4zOSHPjEMbO5/DEVT2-Bard?node-id=109-105&p=f&t=dDGV7Vd0BXiu6xmo-0",
+    liveUrl: "https://fruit-focus-frontend.vercel.app/",
   },
-
   {
     title: "SmartScribe",
     description:
@@ -254,22 +227,48 @@ export const projects = [
     githubUrl: "https://github.com/dzl-i/hackabyte",
     liveUrl: "https://devpost.com/software/studyscribe-eo73sa",
   },
-
   {
-    title: "Fruit Focus",
+    title: "Planterior",
     description:
-      "An interactive web app that helps users discover seasonal fruits available across different regions of Australia. Features a powerful search system that filters fruits by name, nutritional content, or seasonality. Includes comprehensive fruit profiles with detailed macro and micronutrient data to support healthy and informed choices.",
+      "A responsive indoor plant shopping website with a built-in recommendation system. Users can browse, search, and filter plants by categories like price, popularity, and name. Includes detailed product pages and a seamless checkout experience, with efficient state management to track selected items.",
     images: [
-      "/FruitFocus.png",
-      "/FruitFocus2.png",
-      "/FruitFocus3.png",
-      "/FruitFocus4.png",
-      "/FruitFocus5.png",
-      "/FruitFocus6.png",
+      "/Planterior.png",
+      "/Planterior2.png",
+      "/Planterior3.png",
+      "/Planterior4.png",
+      "/Planterior5.png",
+      "/Planterior6.png",
+      "/Planterior7.png",
+      "/Planterior8.png",
+      "/Planterior9.png",
     ],
-    tags: ["React", "TypeScript", "Mantine UI"],
+    tags: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
     githubUrl:
-      "https://www.figma.com/design/jFadqUyKAE4zOSHPjEMbO5/DEVT2-Bard?node-id=109-105&p=f&t=dDGV7Vd0BXiu6xmo-0",
-    liveUrl: "https://fruit-focus-frontend.vercel.app/",
+      "https://www.figma.com/design/SUuqqbwXmjCK7WGqbdSnFe/Planterior?t=Xg8BVgIfGzOcwz0S-0",
+    liveUrl: "https://planterior.vercel.app/",
   },
+
+  // {
+  //   title: "Airtable Clone",
+  //   description:
+  //     "A full-featured Airtable-inspired application with Google authentication, allowing users to create bases, manage tables, and build customizable views. Includes advanced table functionality like filtering, sorting, searching, and hiding fields using TanStack Table. Supports infinite scroll and handles over 100k rows with efficient pagination.",
+  //   images: [
+  //     "/Airtable.png",
+  //     "/Airtable2.png",
+  //     "/Airtable3.png",
+  //     "/Airtable4.png",
+  //     "/Airtable5.png",
+  //   ],
+  //   tags: [
+  //     "Next.js",
+  //     "TypeScript",
+  //     "Tailwind CSS",
+  //     "tRPC",
+  //     "TanStack Table",
+
+  //     "Prisma",
+  //   ],
+  //   githubUrl: "#",
+  //   liveUrl: "https://airtable-zeta.vercel.app/home",
+  // },
 ];

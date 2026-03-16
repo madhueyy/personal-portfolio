@@ -119,7 +119,7 @@ export default function Home() {
             >
               Software Engineering Student
               <span className="mx-2">•</span>
-              Frontend & UI/UX Design
+              Full-Stack Development & UI/UX Design
             </Badge>
           </motion.div>
 
@@ -163,8 +163,8 @@ export default function Home() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.4 }}
           >
-            Aspiring frontend developer passionate about crafting intuitive,
-            engaging, and responsive digital experiences.
+            Software engineer with a passion for building efficient, scalable,
+            and impactful applications.
           </motion.p>
 
           <motion.div
@@ -263,14 +263,14 @@ export default function Home() {
                   <div className="ml-4">
                     interests: [
                     <span className="text-amber-500">
-                      "React", "UI/UX Design", "Innovation"
+                      "Full stack", "Frontend", "UI/UX Design"
                     </span>
                     ],
                   </div>
                   <div className="ml-4">
                     goal:{" "}
                     <span className="text-amber-500">
-                      "Build intuitive digital experiences"
+                      "Design and implement software that makes an impact"
                     </span>
                   </div>
                   <div className="text-violet-600">{"}"}</div>
@@ -286,27 +286,22 @@ export default function Home() {
             variants={slideRight}
           >
             <div className="inline-flex items-center gap-2">
-              <User className="text-violet-600" size={28} />
-              <h2 className="text-3xl font-bold">About Me</h2>
+              <User className="text-violet-600" size={30} />
+              <h2 className="text-3xl md:text-4xl font-bold">About Me</h2>
             </div>
-
-            <h3 className="text-3xl md:text-4xl font-bold">
-              Designing with empathy, building with purpose
-            </h3>
 
             <p className="text-muted-foreground">
               I'm a final-year software engineering student with a strong focus
-              on frontend development and a deep interest in UI/UX design. I
-              enjoy translating complex ideas into simple, beautiful, and usable
-              interfaces.
+              on full-stack and frontend development with an interest in human
+              computer interaction.
             </p>
 
             <p className="text-muted-foreground">
-              I’m actively seeking internship opportunities where I can
-              contribute to frontend projects while deepening my understanding
-              of user-centered design. I’m especially drawn to roles that
-              combine creativity with code and allow me to grow as both a
-              developer and designer.
+              I’m actively seeking graduate software engineering roles where I
+              can contribute to building robust, scalable applications, continue
+              learning across the stack and make a meaningful impact through
+              technology. I’m especially drawn to roles that combine creativity
+              with code and allow me to grow as both a developer and designer.
             </p>
           </motion.div>
         </motion.div>
@@ -411,7 +406,7 @@ export default function Home() {
             </div>
             <p className="text-xl text-zinc-500 mb-8 max-w-2xl mx-auto">
               Here are some projects I've worked on that showcase my skills in
-              frontend development and UI/UX design.
+              full stack development and UI/UX design.
             </p>
 
             <div className="grid grid-cols-1 xl:grid-cols-2 gap-8">
@@ -512,7 +507,7 @@ export default function Home() {
       {/* Footer */}
       <footer className="py-6 px-4 sm:px-6 bg-white backdrop-blur-2xl">
         <div className="max-w-7xl text-gray-500 mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
-          <p>Madhu Shrestha © 2025</p>
+          <p>Madhu Shrestha © 2026</p>
 
           <div className="flex gap-4">
             <Button
